@@ -1,0 +1,17 @@
+{
+  "name": "gro-google-search-ads-exact-negatives",
+  "displayName": "High-Intent Google Search Campaigns and Negative Keyword Hygiene (Chiến dịch Google Search ý định cao và vệ sinh từ khóa phủ định)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-google-search-ads-exact-negatives",
+  "homepage": "https://github.com/vbc-official",
+  "description": "High-Intent Google Search Campaigns and Negative Keyword Hygiene | Chiến dịch Google Search ý định cao và vệ sinh từ khóa phủ định - Xây dựng cấu trúc chiến dịch Google Search nhắm ý",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-google-search-ads-exact-negatives (Chiến dịch Google Search ý định cao và vệ sinh từ khóa phủ định) to my current task",
+    "Validate inputs and checklist for gro-google-search-ads-exact-negatives"
+  ]
+}
